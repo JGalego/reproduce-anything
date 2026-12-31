@@ -9,7 +9,7 @@
 Every bug fix starts with the same chore: making the bug happen. Hand that part over. Give `reproduce` a GitHub issue, a stack trace or a CI log, and it
 hands back **one small pytest test that fails because of that bug**. If it can't, it tells you what it tried.
 
-## A bug from 2022, caught in 33 seconds
+## A bug that waited since 2022
 
 In May 2022 someone [told RDFLib](https://github.com/RDFLib/rdflib/issues/1967) that a query over a long list dies with "maximum recursion depth". It was fixed in
 December 2026. We gave `reproduce` that issue and the code from just before the fix. It wrote this, for 12 cents:
