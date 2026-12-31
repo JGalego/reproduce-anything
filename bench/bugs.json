@@ -1,0 +1,507 @@
+{
+ "bugs": [
+  {
+   "id": "hkuds__lightrag-5162",
+   "repo": "HKUDS/LightRAG",
+   "stars": 41389,
+   "base": "472eec2a962b18f44e169fd2f5df2a13623a7c7e",
+   "fix": "cd28f9628581d1a61f277f87bd9a755e84964c59",
+   "pr": "https://github.com/HKUDS/LightRAG/pull/5162",
+   "issue": "https://github.com/HKUDS/LightRAG/issues/5161",
+   "title": "[Bug]: RAGAS can score the first retrieved chunk as third after /query groups references by file",
+   "merged": "2026-12-12",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e .[test]",
+   "flips": 7,
+   "split": "dev"
+  },
+  {
+   "id": "mvanhorn__last30days-skill-1731",
+   "repo": "mvanhorn/last30days-skill",
+   "stars": 89026,
+   "base": "51d81758a7ac043fe779a66b9e37aecaac81adbe",
+   "fix": "b6696ce35f5bb20c7cc49447fa9ba4326e7aefd9",
+   "pr": "https://github.com/mvanhorn/last30days-skill/pull/1731",
+   "issue": "https://github.com/mvanhorn/last30days-skill/issues/1728",
+   "title": "Library duplicate selection ignores nanosecond mtimes, diverging from the Rust-backed index",
+   "merged": "2026-12-01",
+   "project": ".",
+   "install": "INSTALLED 3.12 -r pyproject.toml --group dev",
+   "flips": 1,
+   "split": "dev"
+  },
+  {
+   "id": "motioneye-project__motioneye-3557",
+   "repo": "motioneye-project/motioneye",
+   "stars": 4753,
+   "base": "c58498ca03a351d379239558292332a8d6ce7f55",
+   "fix": "37c452f7602227482dade47591aea7ea58c2268c",
+   "pr": "https://github.com/motioneye-project/motioneye/pull/3557",
+   "issue": "https://github.com/motioneye-project/motioneye/issues/1887",
+   "title": "monitor_1 applying to wrong camera",
+   "merged": "2026-11-16",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e .",
+   "flips": 3,
+   "split": "dev"
+  },
+  {
+   "id": "nickclyde__duckduckgo-mcp-server-79",
+   "repo": "nickclyde/duckduckgo-mcp-server",
+   "stars": 1624,
+   "base": "2a9295258e9831e7fae03ed3fbe04bbe1ad421a2",
+   "fix": "1e682921e6f5bf05fc2907d907b021e3e02760af",
+   "pr": "https://github.com/nickclyde/duckduckgo-mcp-server/pull/79",
+   "issue": "https://github.com/nickclyde/duckduckgo-mcp-server/issues/78",
+   "title": "curl backend: an HTTP 202 anomaly page is reported as \"No results\" with advice to install [browser]",
+   "merged": "2026-12-23",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group dev",
+   "flips": 156,
+   "split": "test"
+  },
+  {
+   "id": "prefecthq__fastmcp-6778",
+   "repo": "PrefectHQ/fastmcp",
+   "stars": 29183,
+   "base": "fc60b83adb705977fe4cf6ed78ef032e7e13a973",
+   "fix": "7c54ee70b9c942e74faffcb9d68d641ac8e42412",
+   "pr": "https://github.com/PrefectHQ/fastmcp/pull/6778",
+   "issue": "https://github.com/PrefectHQ/fastmcp/issues/6776",
+   "title": "Parameter descriptions under Keyword Args and Other Parameters are missing from the tool schema",
+   "merged": "2026-12-14",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group dev",
+   "flips": 2,
+   "split": "test"
+  },
+  {
+   "id": "parthjadhav__tkinter-designer-489",
+   "repo": "ParthJadhav/Tkinter-Designer",
+   "stars": 10254,
+   "base": "61ce0665ce68e255fd8bead3c14aac6c877bfa05",
+   "fix": "847fb4c1822ce5713b58b457d2419396510446e0",
+   "pr": "https://github.com/ParthJadhav/Tkinter-Designer/pull/489",
+   "issue": "https://github.com/ParthJadhav/Tkinter-Designer/issues/480",
+   "title": "TKDESIGNER_VERBOSE=true crashes CLI at import with ValueError",
+   "merged": "2026-11-30",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . pytest flake8 pylint",
+   "flips": 5,
+   "split": "test"
+  },
+  {
+   "id": "rdflib__rdflib-3783",
+   "repo": "RDFLib/rdflib",
+   "stars": 2591,
+   "base": "45b86ad4e9374c7ac53c732a3766432e277dd5d9",
+   "fix": "25006cd6a75364e6d773912a460abe53863797f4",
+   "pr": "https://github.com/RDFLib/rdflib/pull/3783",
+   "issue": "https://github.com/RDFLib/rdflib/issues/1967",
+   "title": "\"maximum recursion depth\" when a SPARQL query tries to get all the values in a long list fails with ",
+   "merged": "2026-12-10",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group dev --group tests",
+   "flips": 3,
+   "split": "test"
+  },
+  {
+   "id": "wialon__gmqtt-166",
+   "repo": "wialon/gmqtt",
+   "stars": 453,
+   "base": "8a65a4051453cdbc395a76793b5b3452e8ffaf7d",
+   "fix": "0de62c835e9aaff8c202889492c972e5cd564d58",
+   "pr": "https://github.com/wialon/gmqtt/pull/166",
+   "issue": "https://github.com/wialon/gmqtt/issues/165",
+   "title": "O(n\u00b2) MQTTv5 property-list parsing allows CPU exhaustion (CWE-407, CVSS 7.5)",
+   "merged": "2026-11-09",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . -r requirements_test.txt",
+   "flips": 3,
+   "split": "test"
+  },
+  {
+   "id": "trallnag__prometheus-fastapi-instrumentator-353",
+   "repo": "trallnag/prometheus-fastapi-instrumentator",
+   "stars": 1493,
+   "base": "39dae6b0cbd076d277f8fe410424b051cab5ccb8",
+   "fix": "fd41ea631d84c8faa28936733ffd835ceff90ef4",
+   "pr": "https://github.com/trallnag/prometheus-fastapi-instrumentator/pull/353",
+   "issue": "https://github.com/trallnag/prometheus-fastapi-instrumentator/issues/275",
+   "title": "Instrumentator middleware includes BackgroundTask duration in http request latency metrics",
+   "merged": "2026-12-08",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . black flake8 requests pytest pytest-cov rope isort mypy devtools asgiref uvicorn gunicorn pytest-asyncio fastapi httpx2",
+   "flips": 3,
+   "split": "test"
+  },
+  {
+   "id": "vyperlang__vyper-5322",
+   "repo": "vyperlang/vyper",
+   "stars": 5192,
+   "base": "e1557a510fb41adaa5af871fb4735f0add1fa66a",
+   "fix": "d994ad4991aa3710bdaf838b25c3ec384f511e8d",
+   "pr": "https://github.com/vyperlang/vyper/pull/5322",
+   "issue": "https://github.com/vyperlang/vyper/issues/4961",
+   "title": "Invalid `convert()` type-pairs silently accepted",
+   "merged": "2026-11-06",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group test --group dev",
+   "flips": 9,
+   "split": "test"
+  },
+  {
+   "id": "avenoxai__avenoxbeyin-819",
+   "repo": "avenoxai/avenoxbeyin",
+   "stars": 1820,
+   "base": "e2f1e75114f5ded64766b1ad4c34cfb0c9174fef",
+   "fix": "9a1d8b1ad271545746a3c28b81b050d003ad1768",
+   "pr": "https://github.com/avenoxai/avenoxbeyin/pull/819",
+   "issue": "https://github.com/avenoxai/avenoxbeyin/issues/818",
+   "title": "companion-compact: delta payload'\u0131 '[[0, 570], \u2026]' yaz\u0131yor, Obsidian grafi\u011finde sahte \u00e7\u00f6z\u00fclmeyen d\u00fc\u011f\u00fcm olu\u015fuyor (3.13.0)",
+   "merged": "2026-11-19",
+   "project": ".",
+   "install": "INSTALLED 3.12",
+   "flips": 2,
+   "split": "test"
+  },
+  {
+   "id": "vitalik__django-ninja-1878",
+   "repo": "vitalik/django-ninja",
+   "stars": 9271,
+   "base": "93056f6b096874703b6fc94e330124fca9408837",
+   "fix": "97f02874f10c3dac3067ee7cc66dae37c8c18fb3",
+   "pr": "https://github.com/vitalik/django-ninja/pull/1878",
+   "issue": "https://github.com/vitalik/django-ninja/issues/1704",
+   "title": "[BUG] ATOMIC_REQUESTS = True does not roll back transactions when exceptions are raised inside view functions",
+   "merged": "2026-12-17",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group test --group dev",
+   "flips": 3,
+   "split": "test"
+  },
+  {
+   "id": "derv82__wifit3-234",
+   "repo": "derv82/wifit3",
+   "stars": 4393,
+   "base": "c72ca41f2fa99ccf707c234d034970f742e3d2ec",
+   "fix": "837b963ead928e6a62eca3bf871d27833c0c3d9c",
+   "pr": "https://github.com/derv82/wifit3/pull/234",
+   "issue": "https://github.com/derv82/wifit3/issues/232",
+   "title": "[Bug]: regression in v0.8.1 - hashtopolis TypeError",
+   "merged": "2026-12-18",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group dev",
+   "flips": 1,
+   "split": "test"
+  },
+  {
+   "id": "fossasia__voxbento-1429",
+   "repo": "fossasia/voxbento",
+   "stars": 1548,
+   "base": "c3fd28ba774776d37d130c85be34dec201ce6a2a",
+   "fix": "a79aecc32aa1444b1f55cdb26c94e76c604797a6",
+   "pr": "https://github.com/fossasia/voxbento/pull/1429",
+   "issue": "https://github.com/fossasia/voxbento/issues/1415",
+   "title": "ElevenLabs room captions never start when the room's spoken language isn't set",
+   "merged": "2026-12-12",
+   "project": ".",
+   "install": "INSTALLED 3.12 -r pyproject.toml --group dev",
+   "flips": 7,
+   "split": "test"
+  },
+  {
+   "id": "pdm-project__pdm-4063",
+   "repo": "pdm-project/pdm",
+   "stars": 8749,
+   "base": "be65f30571a5245c2dd39f660f702b17912f4403",
+   "fix": "944a6f8fd09d10e149486675584bdafcf86343c3",
+   "pr": "https://github.com/pdm-project/pdm/pull/4063",
+   "issue": "https://github.com/pdm-project/pdm/issues/4060",
+   "title": "`TypeError: Unsupported marker type: EmptyMarker` when a dependency has an unsatisfiable PEP 508 marker",
+   "merged": "2026-12-14",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group test",
+   "flips": 1,
+   "split": "test"
+  },
+  {
+   "id": "jgravelle__jcodemunch-mcp-1705",
+   "repo": "jgravelle/jcodemunch-mcp",
+   "stars": 2935,
+   "base": "3de66e6b8500abb8187c4ce5c9c142152cb696ea",
+   "fix": "f9b6c8205273a41d4935e873af90d1c56e0c4ef3",
+   "pr": "https://github.com/jgravelle/jcodemunch-mcp/pull/1705",
+   "issue": "https://github.com/jgravelle/jcodemunch-mcp/issues/1704",
+   "title": "Trailing commas inflate TypeScript parameter counts",
+   "merged": "2026-12-06",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group dev",
+   "flips": 6,
+   "split": "test"
+  },
+  {
+   "id": "vacanza__holidays-5030",
+   "repo": "vacanza/holidays",
+   "stars": 2062,
+   "base": "1ffe8d4d4ef8d2bf15efdb364bf1e1d7fb932235",
+   "fix": "524b00d63672c3e42a5f5e1172889f55d748508b",
+   "pr": "https://github.com/vacanza/holidays/pull/5030",
+   "issue": "https://github.com/vacanza/holidays/issues/5014",
+   "title": "Azerbaijan: \"Ramazan bayrami\" and \"Qurban bayrami\" should be spelled \"bayram\u0131\"",
+   "merged": "2026-12-29",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group dev --group ci --group tests",
+   "flips": 4,
+   "split": "test"
+  },
+  {
+   "id": "tox-dev__sphinx-autodoc-typehints-1151",
+   "repo": "tox-dev/sphinx-autodoc-typehints",
+   "stars": 589,
+   "base": "f04e6e081293b8873a3fd85d0f9ed727973b79af",
+   "fix": "dee84c572a8412dde7876003f8241265ae17b7bc",
+   "pr": "https://github.com/tox-dev/sphinx-autodoc-typehints/pull/1151",
+   "issue": "https://github.com/tox-dev/sphinx-autodoc-typehints/issues/1147",
+   "title": "annotations of a `functools.wraps`-wrapped property are evaluated in the wrapper's globals",
+   "merged": "2026-11-24",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group dev --group test",
+   "flips": 2,
+   "split": "test"
+  },
+  {
+   "id": "astrbotdevs__astrbot-9890",
+   "repo": "AstrBotDevs/AstrBot",
+   "stars": 49022,
+   "base": "1f6a0d8bd35a7c640b55bd71f378f29479e0eab7",
+   "fix": "18507142f8833f1e448f9fbfd161c0a727581986",
+   "pr": "https://github.com/AstrBotDevs/AstrBot/pull/9890",
+   "issue": "https://github.com/AstrBotDevs/AstrBot/issues/9884",
+   "title": "[Bug] \u201cplatform_settings.empty_mention_waiting\u201d\u5f00\u542f\u5bfc\u81f4\u7684LLM\u5524\u9192\u8bcd\u8bbe\u7f6e\u65e0\u6548",
+   "merged": "2026-12-07",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group dev",
+   "flips": 3,
+   "split": "test"
+  },
+  {
+   "id": "slackapi__bolt-python-1629",
+   "repo": "slackapi/bolt-python",
+   "stars": 1344,
+   "base": "59a39d30359360ccfbf6d4e5e4dca52661af3ee1",
+   "fix": "6b3c456e9fe8ec6ddcf0be86ab23e8ec88f14e50",
+   "pr": "https://github.com/slackapi/bolt-python/pull/1629",
+   "issue": "https://github.com/slackapi/bolt-python/issues/1628",
+   "title": "Form-encoded requests containing the word \"payload\" are parsed as an empty body",
+   "merged": "2026-12-16",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . -r requirements/adapter_dev.txt -r requirements/async_dev.txt -r requirements/dev_tools.txt -r requirements/test.txt -r requirements/test_adapter.txt -r requirements/test_async.txt",
+   "flips": 3,
+   "split": "test"
+  },
+  {
+   "id": "alpacahq__alpaca-py-888",
+   "repo": "alpacahq/alpaca-py",
+   "stars": 1661,
+   "base": "cddfe2025a2a921a41c414c7239157f093a72a33",
+   "fix": "9b9d14f00d29ee0d45ec199b3b9090ef7ead3926",
+   "pr": "https://github.com/alpacahq/alpaca-py/pull/888",
+   "issue": "https://github.com/alpacahq/alpaca-py/issues/657",
+   "title": "[Bug]: No CashInterest Model for CreateAccountRequest",
+   "merged": "2026-11-11",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . pytest pytest-asyncio requests-mock black mypy isort pre-commit furo Sphinx sphinx-copybutton enum-tools sphinx-toolbox",
+   "flips": 2,
+   "split": "test"
+  },
+  {
+   "id": "boxed__mutmut-664",
+   "repo": "boxed/mutmut",
+   "stars": 1674,
+   "base": "3060f3131f36effe7b3259f4811913e2a1c1fe8b",
+   "fix": "1120c92314ded1763cde96024fecc7759d8f717c",
+   "pr": "https://github.com/boxed/mutmut/pull/664",
+   "issue": "https://github.com/boxed/mutmut/issues/662",
+   "title": "`forkserver` drops pytest's output when the stats run or the clean run fails",
+   "merged": "2026-12-02",
+   "project": ".",
+   "install": "INSTALLED 3.12 -e . --group dev",
+   "flips": 4,
+   "split": "test"
+  },
+  {
+   "id": "holoviz__panel-9135",
+   "repo": "holoviz/panel",
+   "stars": 5859,
+   "base": "f1e9f1b9a19ddc21667c876c887c3f3b90b16b59",
+   "fix": "0be62554ac0fc11019d5c4bd65fccadcafbf6d3b",
+   "pr": "https://github.com/holoviz/panel/pull/9135",
+   "issue": "https://github.com/holoviz/panel/issues/8098",
+   "title": "ValueError when rangeSlider values change",
+   "merged": "2026-11-23",
+   "project": ".",
+   "install": "INSTALLED 3.12 -r pyproject.toml --extra dev --extra tests",
+   "flips": 4,
+   "split": "test"
+  }
+ ],
+ "dropped": [
+  {
+   "id": "dograh-hq__dograh-1033",
+   "why": "own tests do not flip (0 before, 0 after) [\"E   ModuleNotFoundError: No module named 'dotenv'\"]"
+  },
+  {
+   "id": "bytedance__deer-flow-8790",
+   "why": "own tests do not flip (19 before, 19 after) ['  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))']"
+  },
+  {
+   "id": "python-escpos__python-escpos-892",
+   "why": "own tests do not flip (0 before, 0 after) [\"E   FileNotFoundError: [Errno 2] No such file or directory: '/work/repo/src/escpos/capabilities.json'\"]"
+  },
+  {
+   "id": "jschneier__django-storages-1475",
+   "why": "own tests do not flip (1 before, 1 after) ['1 error in 0.39s']"
+  },
+  {
+   "id": "scverse__cellrank-1404",
+   "why": "HEAVY: needs a deep-learning framework"
+  },
+  {
+   "id": "gorakhargosh__watchdog-1512",
+   "why": "own tests do not flip (1 before, 1 after) ['============================== 1 skipped in 0.10s ==============================']"
+  },
+  {
+   "id": "moggieuk__happy-hare-1575",
+   "why": "own tests do not flip (0 before, 0 after) [\"AttributeError: partially initialized module 'selectors' has no attribute 'SelectSelector' (most likely due to a circular import)\"]"
+  },
+  {
+   "id": "vllm-project__speculators-1568",
+   "why": "HEAVY: needs a deep-learning framework"
+  },
+  {
+   "id": "nokse22__high-tide-691",
+   "why": "not a bug report"
+  },
+  {
+   "id": "minishlab__model2vec-449",
+   "why": "own tests do not flip (0 before, 0 after) [\"E   ModuleNotFoundError: No module named 'torch'\"]"
+  },
+  {
+   "id": "tobymao__sqlglot-8940",
+   "why": "not a bug report"
+  },
+  {
+   "id": "theroyallab__tabbyapi-528",
+   "why": "not a bug report"
+  },
+  {
+   "id": "albumentations-team__albumentationsx-631",
+   "why": "own tests do not flip (0 before, 0 after) [\"E   Use PyTorch's platform-specific command for CUDA or MPS, and replace headless with gui, contrib, or contrib-headless if needed.\"]"
+  },
+  {
+   "id": "conan-io__conan-20490",
+   "why": "own tests do not flip (1 before, 1 after) ['1 error in 0.64s']"
+  },
+  {
+   "id": "searxng__searxng-6935",
+   "why": "own tests do not flip (1 before, 1 after) ['1 error in 0.17s']"
+  },
+  {
+   "id": "jundot__omlx-6694",
+   "why": "HEAVY: needs a deep-learning framework"
+  },
+  {
+   "id": "teng-lin__notebooklm-py-2560",
+   "why": "not a bug report"
+  },
+  {
+   "id": "frappe__lending-1743",
+   "why": "own tests do not flip (1 before, 1 after) ['1 error in 0.22s']"
+  },
+  {
+   "id": "stickerdaniel__linkedin-mcp-server-1619",
+   "why": "own tests do not flip (35 before, 35 after) ['============================= 35 skipped in 20.97s =============================']"
+  },
+  {
+   "id": "homeassistant-ai__ha-mcp-3010",
+   "why": "own tests do not flip (0 before, 0 after) [\"ERROR: Unit and e2e tests cannot run in the same pytest session. They share an asyncio event loop per xdist worker, and e2e's Docker/HTTP state then contaminates AsyncMock-based unit tests. Run them separately: 'uv run pytest src/unit/ -n2' and 'uv run pytest src/e2e/ -n2 --dist loadscope'.\"]"
+  },
+  {
+   "id": "basicmachines-co__basic-memory-2225",
+   "why": "own tests do not flip (90 before, 90 after) ['90 passed, 1 warning in 21.02s']"
+  },
+  {
+   "id": "scikit-hep__pyhf-2823",
+   "why": "HEAVY: needs a deep-learning framework"
+  },
+  {
+   "id": "enuno__unifi-mcp-server-384",
+   "why": "not a bug report"
+  },
+  {
+   "id": "modelscope__ms-swift-10687",
+   "why": "HEAVY: needs a deep-learning framework"
+  },
+  {
+   "id": "haohao-end__openagent-969",
+   "why": "not a bug report"
+  },
+  {
+   "id": "aio-libs__aiokafka-1215",
+   "why": "own tests do not flip (14 before, 14 after) ['14 skipped in 0.19s']"
+  },
+  {
+   "id": "aratako__irodori-tts-73",
+   "why": "HEAVY: needs a deep-learning framework"
+  },
+  {
+   "id": "sublimelsp__lsp-2632",
+   "why": "own tests do not flip (1 before, 1 after) ['1 error in 0.26s']"
+  },
+  {
+   "id": "xlang-ai__osworld-884",
+   "why": "pyproject.toml` nor `setup.py` are present in the\n      directory\n\n---\n[3.12] -r pyproject.toml: Using Python 3.12.12 environment at: /work/venv\n  \u00d7 Failed to build `agp-client @\n  \u2502 file:///work/repo/mm_agents/surferH/agp_client`\n  \u2570\u2500\u25b6 /work/repo/mm_agents/surferH/agp_client does not appear to be a Python\n      project, as neither `pyproject.toml` nor `setup.py` are present in the\n      directory"
+  },
+  {
+   "id": "meeb__tubesync-1666",
+   "why": "own tests do not flip (2 before, 2 after) ['2 errors in 0.20s']"
+  },
+  {
+   "id": "lucidrains__x-transformers-466",
+   "why": "not a bug report"
+  },
+  {
+   "id": "earthians__marley-1418",
+   "why": "patch: error: patch failed: healthcare/healthcare/doctype/insurance_claim/test_insurance_claim.py:73\nerror: healthcare/healthcare/doctype/insurance_claim/test_insurance_claim.py: patch does not apply"
+  },
+  {
+   "id": "ministackorg__ministack-2985",
+   "why": "own tests do not flip (6 before, 6 after) ['6 errors in 2.49s']"
+  },
+  {
+   "id": "python-social-auth__social-core-2334",
+   "why": "not a bug report"
+  },
+  {
+   "id": "dao-ailab__flash-attention-2814",
+   "why": "own tests do not flip (0 before, 0 after) [\"INTERNALERROR> KeyError: 'getpwuid(): uid not found: 1000'\"]"
+  },
+  {
+   "id": "pypa__pipx-2740",
+   "why": "own tests do not flip (0 before, 0 after) []"
+  },
+  {
+   "id": "numba__numba-11003",
+   "why": "own tests do not flip (1 before, 1 after) ['1 error in 0.27s']"
+  },
+  {
+   "id": "hardbyte__python-can-2134",
+   "why": "own tests do not flip (19 before, 19 after) ['\\x1b[1;31m      FAIL\\x1b[0m [   0.000us] \\x1b[1;31mtest/test_kvaser.py::KvaserTest::test_local_transmit_ioctl_buffer_types\\x1b[0m \\x1b[96mAssertionError\\x1b[0m: \\x1b[94m1\\x1b[0m != \\x1b[94m4\\x1b[0m']"
+  },
+  {
+   "id": "unslothai__unsloth-zoo-2424",
+   "why": "HEAVY: needs a deep-learning framework"
+  }
+ ]
+}
